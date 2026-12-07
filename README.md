@@ -9,7 +9,7 @@ Format:
 
 | Question | Key Takeaway |
 | -------- | ------------ |
-| Row 1 A  | Row 1 B      |
+| 1.       | HashMap is sometimes more time efficient than sorting |
 | Row 2 A  | Row 2 B      |
 
 <!---LeetCode Topics Start-->
