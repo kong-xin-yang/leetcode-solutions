@@ -20,16 +20,21 @@ public:
         while (endPointer < s.length()) {
             char currentCharacter = s[endPointer];
 
+            // jump start pointer if the current character is seen already
+            // and has an index greater than the start pointer
             if (seenCharacters.count(currentCharacter)
                     && seenCharacters[currentCharacter] >= startPointer) {
                 startPointer = seenCharacters[currentCharacter] + 1;
             }
 
+            // update the hash map with the latest indexes of characters
             seenCharacters[currentCharacter] = endPointer;
 
+            // check max length
             int currentLength = endPointer - startPointer + 1;
             maxLength = max(maxLength, currentLength);
 
+            // increment end pointer
             endPointer += 1;
         }
 
