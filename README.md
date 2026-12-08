@@ -6,11 +6,13 @@ Format:
 2. Space & time complexity
 3. Key takeaway
 
+Key revision pointers:
+1. pointers and addresses (C++)
 
 | Question | Key Takeaway |
 | -------- | ------------ |
-| 1.       | HashMap is sometimes more time efficient than sorting |
-| Row 2 A  | Row 2 B      |
+| 1.       | HashMap is sometimes more time-efficient than sorting for questions requiring the original index |
+| 2.       | Iterative approaches can be sometimes more space-efficient and elegant than recursive approaches; sometimes, they require a dummy variable to be initialised |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
