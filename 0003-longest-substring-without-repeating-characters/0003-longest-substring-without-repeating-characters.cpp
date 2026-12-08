@@ -1,19 +1,18 @@
 /*
- * pattern/data structure: hash map
- * space & time complexity: O(n), O(n) (n = size of nums)
- * key takeaway: sometimes, sorting is inefficient compared
- *     to using a hash map
+ * pattern/data structure: hash map, sliding window
+ * space & time complexity: O(1), O(n) (n = length of s)
+ * key takeaway: for a sliding window, never rewind the end pointer
+ *     and only jump the start pointer if it is within the window
+ *
+ * the hash map can be replaced with a fixed-sized int array
+ *     for faster runtime (since characters are limited)
  */
 
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        if (!s.length()) {
-            return 0;
-        }
-
         int startPointer = 0, endPointer = 0;
-        int maxLength = 1;
+        int maxLength = 0;
 
         // key: character -> value: index (endPointer)
         unordered_map<char, int> seenCharacters;
@@ -25,7 +24,7 @@ public:
                     && seenCharacters[currentCharacter] >= startPointer) {
                 startPointer = seenCharacters[currentCharacter] + 1;
             }
-            
+
             seenCharacters[currentCharacter] = endPointer;
 
             int currentLength = endPointer - startPointer + 1;
