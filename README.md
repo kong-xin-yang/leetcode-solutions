@@ -14,6 +14,7 @@ Key revision pointers:
 | 1.       | HashMap is sometimes more time-efficient than sorting for questions requiring the original index |
 | 2.       | Iterative approaches can be sometimes more space-efficient and elegant than recursive approaches; sometimes, they require a dummy variable to be initialised |
 | 3.       | Never decrement the pointers of a sliding window |
+| 4.       | Take note of the edge cases and ensure partitions are not overlapping for binary search |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
