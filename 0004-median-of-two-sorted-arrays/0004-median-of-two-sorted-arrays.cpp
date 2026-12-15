@@ -1,8 +1,9 @@
 /*
- * pattern/data structure: binary search
+ * pattern/data structure: binary search, hash map
  * space & time complexity: O(1), O(log (m+n)) (n, m = length of num1, num2)
- * key takeaway: for a sliding window, never rewind the end pointer
- *     and only jump the start pointer if it is within the window
+ * key takeaway: take note of the edge cases for binary searchs, and handle
+ *     them appropriately, and ensure no overlapping partitions (so that the 
+ *.    binary search keeps advancing)
  *
  * the hash map can be replaced with a fixed-sized int array
  *     for faster runtime (since characters are limited)
