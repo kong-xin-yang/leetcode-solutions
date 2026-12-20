@@ -4,6 +4,9 @@
  * key takeaway: the inner strings within palindromic strings must
  *     be palindromic as well; hence, palindromic checks of inner strings
  *     should be used as part of further palindromic checks
+ *
+ * consecutive same letters can be combined into one group to carry out both even
+ *     and odd checks into one singular check
  */
 
 class Solution {
