@@ -4,9 +4,6 @@
  * key takeaway: take note of the edge cases for binary searchs, and handle
  *     them appropriately, and ensure no overlapping partitions (so that the 
  *     binary search keeps advancing)
- *
- * the hash map can be replaced with a fixed-sized int array
- *     for faster runtime (since characters are limited)
  */
 
 class Solution {
