@@ -1,7 +1,7 @@
 /*
  * pattern/data structure: array of strings
- * space & time complexity: O(1), O(log (m+n)) (n, m = length of num1, num2)
- * key takeaway: take note of the edge cases for binary searchs, and handle
+ * space & time complexity: O(1), O(n) (n = length of s)
+ * key takeaway: take note of the edge cases for binary serchs, and handle
  *     them appropriately, and ensure no overlapping partitions (so that the 
  *     binary search keeps advancing)
  */
@@ -14,29 +14,21 @@ public:
             return s;
         }
 
-        vector<string> text(numRows);
-        int rowNum = 0;
-        bool goingDown = true;
+        int cycleLength = 2 * (numRows - 1);
         string result;
+        // reserves space in the cache for result
+        result.reserve(s.length());
 
-        for (char c : s) {
-            text[rowNum].push_back(c);
+        for (int row = 0; row < numRows; row++) {
+            for (int j = row; j < s.length(); j += cycleLength) {
+                result.push_back(s[j]);
 
-            if (rowNum == numRows - 1) {
-                goingDown = false;
-            } else if (rowNum == 0) {
-                goingDown = true;
+                // accounts for the diagonals
+                int diagonalIndex = j + cycleLength - 2 * row;
+                if (row > 0 && row < numRows - 1 && diagonalIndex < s.length()) {
+                    result.push_back(s[diagonalIndex]);
+                }
             }
-
-            if (goingDown) {
-                rowNum++;
-            } else {
-                rowNum--;
-            }
-        }
-
-        for (string x : text) {
-            result += x;
         }
         return result;
     }
