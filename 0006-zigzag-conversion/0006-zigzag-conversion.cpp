@@ -1,9 +1,9 @@
 /*
  * pattern/data structure: array of strings
  * space & time complexity: O(1), O(n) (n = length of s)
- * key takeaway: take note of the edge cases for binary serchs, and handle
- *     them appropriately, and ensure no overlapping partitions (so that the 
- *     binary search keeps advancing)
+ * key takeaway: instead of using a separate vector, using
+ *     a result string and calculating the order of the characters
+ *    is more efficient
  */
 
 class Solution {
