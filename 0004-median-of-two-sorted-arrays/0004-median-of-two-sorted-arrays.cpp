@@ -1,7 +1,7 @@
 /*
  * pattern/data structure: binary search, hash map
  * space & time complexity: O(1), O(log (m+n)) (n, m = length of num1, num2)
- * key takeaway: take note of the edge cases for binary searchs, and handle
+ * key takeaway: take note of the edge cases for binary searches, and handle
  *     them appropriately, and ensure no overlapping partitions (so that the 
  *     binary search keeps advancing)
  */
