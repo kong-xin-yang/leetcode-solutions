@@ -3,7 +3,7 @@
  * space & time complexity: O(1), O(n) (n = length of s)
  * key takeaway: instead of using a separate vector, using
  *     a result string and calculating the order of the characters
- *    is more efficient
+ *     is more efficient
  */
 
 class Solution {
