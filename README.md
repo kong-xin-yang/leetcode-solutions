@@ -15,6 +15,7 @@ Key revision pointers:
 | 2.       | Iterative approaches can be sometimes more space-efficient and elegant than recursive approaches; sometimes, they require a dummy variable to be initialised |
 | 3.       | Never decrement the pointers of a sliding window |
 | 4.       | Take note of the edge cases and ensure partitions are not overlapping for binary search |
+| 5.       | For palindromic checks, make use of previous checks of inner strings to minimise the number of checks |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
