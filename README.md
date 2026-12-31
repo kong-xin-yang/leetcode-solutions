@@ -17,7 +17,7 @@ Key revision pointers:
 | 4.       | Take note of the edge cases and ensure partitions are not overlapping for binary search |
 | 5.       | For palindromic checks, make use of previous checks of inner strings to minimise the number of checks |
 | 6.       | When rearranging strings, it is better to directly determine the pattern of the rearrangement rather than creating an array |
-| 7.       | Check for possible integer overflow before manipulation by reverse engineering |
+| 7.       | Check for possible integer overflow before manipulation by reverse-engineering |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
