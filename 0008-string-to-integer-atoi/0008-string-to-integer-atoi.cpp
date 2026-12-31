@@ -1,44 +1,33 @@
 /*
  * pattern/data structure: integer
- * space & time complexity: O(1), O(1)
- * key takeaway: check for overflow before it actually overflows
+ * space & time complexity: O(1), O(n) (n = length of s)
+ * key takeaway: leading zero check can be skipped as
+ *     it does not affect the final result, and modify the
+ *     string in place to minimize memory usage
  */
 class Solution {
 public:
     int myAtoi(string s) {
         // remove leading whitespace
-        int i = 0;
-        while (i < s.size() &&
-                std::isspace(static_cast<unsigned char>(s[i]))) {
-            i++;
+        int index = 0;
+        while (index < s.size() &&
+                std::isspace(static_cast<unsigned char>(s[index]))) {
+            index++;
         }
-
-        string trimmedString = s.substr(i);
         
         // identify signedness
         bool isPositive = true;
-        if (trimmedString[0] == '+') {
-            trimmedString.erase(0, 1);
-        } else if (trimmedString[0] == '-') {
-            trimmedString.erase(0, 1);
+        if (s[index] == '+') {
+            index++;
+        } else if (s[index] == '-') {
+            index++;
             isPositive = false;
         }
 
         int result = 0;
 
-        // remove leading zeros
-        i = 0;
-        while (i < trimmedString.size() && trimmedString[i] == 0) {
-            i++;
-        }
-        if (i == trimmedString.size()) {
-            return result;
-        }
-        
-        trimmedString = trimmedString.substr(i);
-
         // conversion of numbers
-        for (char c : trimmedString) {
+        for (char c : std::string_view(s).substr(index)) {
             if (!std::isdigit(static_cast<unsigned char>(c))) {
                 break;
             }
