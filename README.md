@@ -41,6 +41,7 @@ Key revision pointers:
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/kong-xin-yang/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/kong-xin-yang/leetcode-solutions/tree/main/0007-reverse-integer/) | Medium |
+| [0009-palindrome-number](https://github.com/kong-xin-yang/leetcode-solutions/tree/main/0009-palindrome-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
