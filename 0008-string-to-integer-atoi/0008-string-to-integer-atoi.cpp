@@ -5,6 +5,7 @@
  *     it does not affect the final result, and modify the
  *     string in place to minimize memory usage
  */
+
 class Solution {
 public:
     int myAtoi(string s) {
