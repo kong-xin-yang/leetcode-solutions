@@ -19,6 +19,7 @@ Key revision pointers:
 | 6.       | When rearranging strings, it is better to directly determine the pattern of the rearrangement rather than creating an array |
 | 7.       | Check for possible integer overflow before manipulation by reverse-engineering |
 | 8.       | Modify the string in place and identify if specific checks (i.e. the leading zero check) are actually needed |
+| 9.       | For palindromic problems, iteratively read from both ends of the input |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
